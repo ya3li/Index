@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>خطوة زواج البحرين 💕</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+/* ===== TOKENS ===== */
+:root{
+  --pk:#e91e8c;--pk2:#f06292;--pu:#7b1fa2;--pu2:#9c27b0;
+  --gd:#ffd700;--wh:#fff;
+  --bg1:#0d0020;--bg2:#2a0050;
+  --card:rgba(255,255,255,0.06);
+  --bd:rgba(255,255,255,0.1);
+  --text:rgba(255,255,255,0.75);
+  --text2:rgba(255,255,255,0.45);
+  --h:64px;
+  --sb:220px;
+  --r16:16px;--r20:20px;--r30:30px;
+}
+
+/* ===== RESET ===== */
+*{margin:0;padding:0;box-sizing:border-box;}
+html{font-size:16px;scroll-behavior:smooth;}
+body{
+  font-family:'Cairo',sans-serif;color:#fff;
+  background:linear-gradient(150deg,#0d0020 0%,#2a0050 35%,#5b1080 65%,#c91080 100%) fixed;
+  min-height:100vh;overflow-x:hidden;
+}
+a{text-decoration:none;color:inherit;}
+
+/* ===== HEARTS BG ===== */
+#hrain{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden;}
+.hd{position:absolute;top:-40px;opacity:0;animation:hfall linear infinite;}
+@keyframes hfall{0%{transform:translateY(0) rotate(0);opacity:0}8%{opacity:.45}92%{opacity:.2}100%{transform:translateY(110vh) rotate(500deg);opacity:0}}
+
+/* ===== HEADER ===== */
+.hdr{
+  position:sticky;top:0;z-index:300;height:var(--h);
+  background:rgba(13,0,32,.92);backdrop-filter:blur(18px);
+  border-bottom:1px solid var(--bd);
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 20px;
+}
+.hdr-logo{display:flex;align-items:center;gap:10px;flex-shrink:0;}
+.logo-c{
+  width:42px;height:42px;border-radius:50%;flex-shrink:0;
+  background:linear-gradient(135deg,var(--pk),var(--pu));
+  display:flex;align-items:center;justify-content:center;font-size:1.2rem;
+  box-shadow:0 0 18px rgba(233,30,140,.5);
+}
+.logo-n{font-size:1.15rem;font-weight:900;
+  background:linear-gradient(135deg,#fff,#f48fb1);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.logo-s{font-size:.62rem;color:var(--text2);letter-spacing:1px;}
+
+.hdr-mid{flex:1;text-align:center;padding:0 12px;overflow:hidden;}
+.rot-txt{
+  display:inline-block;font-size:.82rem;font-weight:700;color:rgba(255,255,255,.8);
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);
+  border-radius:30px;padding:5px 16px;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis;
+  transition:opacity .4s;
+}
+
+.hdr-right{display:flex;align-items:center;gap:8px;flex-shrink:0;}
+.btn-reg{
+  background:linear-gradient(135deg,var(--pk),var(--pu));
+  border:none;padding:8px 16px;border-radius:25px;color:#fff;
+  font-family:'Cairo',sans-serif;font-size:.78rem;font-weight:800;
+  cursor:pointer;white-space:nowrap;
+  box-shadow:0 4px 14px rgba(233,30,140,.4);transition:transform .2s,box-shadow .2s;
+}
+.btn-reg:hover{transform:scale(1.05);box-shadow:0 6px 20px rgba(233,30,140,.6);}
+
+/* ===== LAYOUT ===== */
+.wrap{max-width:1380px;margin:0 auto;display:flex;position:relative;z-index:1;}
+
+/* ===== SIDEBAR ===== */
+.sb{
+  width:var(--sb);flex-shrink:0;
+  padding:20px 12px;
+  background:rgba(13,0,32,.45);backdrop-filter:blur(10px);
+  border-left:1px solid var(--bd);
+  position:sticky;top:var(--h);height:calc(100vh - var(--h));
+  overflow-y:auto;
+}
+.sb::-webkit-scrollbar{width:2px;}
+.sb::-webkit-scrollbar-thumb{background:rgba(233,30,140,.3);border-radius:2px;}
+.sb-sec{margin-bottom:22px;}
+.sb-ttl{
+  font-size:.62rem;font-weight:700;color:var(--text2);
+  letter-spacing:2px;text-transform:uppercase;
+  margin-bottom:8px;padding-bottom:5px;
+  border-bottom:1px solid rgba(255,255,255,.07);
+}
+.sb-nav{list-style:none;}
+.sb-nav li{margin-bottom:2px;}
+.sb-nav a{
+  display:flex;align-items:center;gap:8px;
+  padding:8px 10px;border-radius:12px;
+  color:rgba(255,255,255,.65);font-size:.82rem;font-weight:600;
+  transition:all .2s;border:1px solid transparent;
+}
+.sb-nav a:hover,.sb-nav a.act{
+  background:linear-gradient(135deg,rgba(233,30,140,.22),rgba(123,31,162,.22));
+  color:#fff;border-color:rgba(233,30,140,.25);transform:translateX(-3px);
+}
+.sb-sub{list-style:none;margin-right:16px;margin-top:3px;
+  border-right:2px solid rgba(233,30,140,.18);padding-right:8px;}
+.sb-sub a{
+  display:flex;align-items:center;gap:6px;
+  padding:5px 8px;border-radius:8px;
+  color:rgba(255,255,255,.45);font-size:.76rem;transition:all .2s;
+}
+.sb-sub a:hover{color:#fff;background:rgba(255,255,255,.07);}
+
+.wa-box{
+  margin-top:14px;background:rgba(233,30,140,.1);
+  border:1px solid rgba(233,30,140,.22);border-radius:14px;padding:14px;text-align:center;
+}
+.wa-box a{
+  display:block;background:linear-gradient(135deg,#25d366,#128c7e);
+  color:#fff;border-radius:10px;padding:7px;font-size:.76rem;font-weight:800;margin-top:8px;
+}
+
+/* ===== MAIN ===== */
+.main{flex:1;padding:24px 20px;min-width:0;}
+
+/* ===== NEW TOP AD BANNERS ===== */
+.top-banners{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:24px;}
+.adv-banner{
+  border-radius:var(--r20);padding:20px;
+  display:flex;align-items:center;justify-content:space-between;
+  position:relative;overflow:hidden;box-shadow:0 8px 25px rgba(0,0,0,0.3);
+  border:1px solid rgba(255,255,255,0.1);transition:transform .3s;
+}
+.adv-banner:hover{transform:translateY(-3px);}
+.adv-banner.khitba{
+  background:linear-gradient(135deg, rgba(123,31,162,0.4), rgba(233,30,140,0.3));
+  border-color: rgba(233,30,140,0.3);
+}
+.adv-banner.vip{
+  background:linear-gradient(135deg, rgba(255,215,0,0.15), rgba(13,0,32,0.7));
+  border-color: rgba(255,215,0,0.3);
+}
+.adv-content{max-width:70%;}
+.adv-title{font-size:1.1rem;font-weight:900;color:#fff;margin-bottom:4px;}
+.adv-title span{color:var(--gd);}
+.adv-desc{font-size:0.78rem;color:var(--text);line-height:1.5;}
+.adv-btn{
+  padding:8px 14px;border-radius:20px;font-size:0.75rem;font-weight:800;
+  cursor:pointer;transition:all 0.2s;border:none;white-space:nowrap;
+}
+.adv-btn.wa{background:linear-gradient(135deg,#25d366,#128c7e);color:#fff;}
+.adv-btn.gold{background:linear-gradient(135deg,var(--gd),#ffb300);color:#0d0020;}
+
+/* ===== STATS ===== */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:24px;}
+.sc{
+  background:var(--card);border:1px solid var(--bd);
+  border-radius:var(--r20);padding:18px 12px;text-align:center;
+  transition:transform .3s,box-shadow .3s;cursor:pointer;
+  animation:up .5s ease both;overflow:hidden;position:relative;
+}
+.sc::after{content:'';position:absolute;inset:0;
+  background:linear-gradient(135deg,rgba(233,30,140,.12),rgba(123,31,162,.12));
+  opacity:0;transition:opacity .3s;}
+.sc:hover{transform:translateY(-5px);box-shadow:0 18px 45px rgba(0,0,0,.3),0 0 25px rgba(233,30,140,.1);}
+.sc:hover::after{opacity:1;}
+.si font-size:2rem;display:block;margin-bottom:6px;position:relative;z-index:1;}
+.sn{font-size:1.6rem;font-weight:900;position:relative;z-index:1;
+  background:linear-gradient(135deg,var(--pk),var(--gd));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.sl{font-size:.7rem;color:var(--text2);margin-top:2px;position:relative;z-index:1;}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+
+/* ===== BANNER ===== */
+.banner{
+  width:100%;border-radius:var(--r20);overflow:hidden;margin-bottom:24px;
+  background:linear-gradient(135deg,rgba(233,30,140,.22),rgba(123,31,162,.3),rgba(255,215,0,.1));
+  border:1px solid rgba(255,215,0,.2);min-height:130px;
+  display:flex;align-items:center;justify-content:center;
+  position:relative;box-shadow:0 10px 35px rgba(0,0,0,.3),0 0 40px rgba(233,30,140,.08);
+  animation:up .6s .1s ease both;
+}
+.banner::before{content:'';position:absolute;inset:0;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.05),transparent);
+  animation:shim 3s infinite;}
+@keyframes shim{0%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+.banner-body{text-align:center;padding:22px;position:relative;z-index:1;}
+.banner-body h2{font-size:1.35rem;font-weight:900;color:var(--gd);margin-bottom:5px;text-shadow:0 0 18px rgba(255,215,0,.3);}
+.banner-body p{color:rgba(255,255,255,.7);font-size:.85rem;}
+
+/* ===== TABS ===== */
+.tabs{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap;animation:up .6s .15s ease both;}
+.tab{
+  display:flex;align-items:center;gap:6px;
+  padding:10px 14px;border-radius:14px;border:1px solid var(--bd);background:var(--card);
+  color:rgba(255,255,255,.6);font-family:'Cairo',sans-serif;
+  font-size:.8rem;font-weight:800;cursor:pointer;transition:all .22s;
+  flex:1;min-width:100px;justify-content:center;
+}
+.tab:hover{border-color:rgba(233,30,140,.4);color:#fff;background:rgba(233,30,140,.08);}
+.tab.act{
+  background:linear-gradient(135deg,rgba(233,30,140,.32),rgba(123,31,162,.32));
+  border-color:rgba(233,30,140,.55);color:#fff;
+  box-shadow:0 6px 22px rgba(233,30,140,.2);
+}
+#tabBox{
+  margin-bottom:24px;background:var(--card);border:1px solid var(--bd);
+  border-radius:18px;padding:20px;
+  font-size:.85rem;line-height:1.8;color:var(--text);animation:up .35s ease;
+}
+
+/* ===== GRID CUSTOM STYLES FOR INNER SECTIONS ===== */
+.inner-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:10px;}
+.inner-card{
+  background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);
+  border-radius:12px;padding:12px;display:flex;gap:12px;align-items:center;
+}
+.inner-card font-size:1.8rem;}
+.inner-card h4{font-size:0.85rem;color:#fff;margin-bottom:2px;}
+.inner-card p{font-size:0.75rem;color:var(--text2);line-height:1.4;}
+.inner-btn{
+  background:linear-gradient(135deg,var(--pk),var(--pu));padding:4px 10px;
+  border-radius:15px;color:#fff;font-size:0.7rem;font-weight:700;display:inline-block;margin-top:6px;
+}
+
+/* Simulating Chat Box */
+.chat-container{display:flex;flex-direction:column;gap:10px;max-height:220px;overflow-y:auto;padding-right:5px;}
+.chat-msg{display:flex;gap:10px;background:rgba(255,255,255,0.03);padding:8px 12px;border-radius:12px;border-right:3px solid var(--pk);}
+.chat-msg.female{border-right-color:var(--pu);}
+.chat-meta{font-weight:800;font-size:0.78rem;color:var(--gd);margin-bottom:2px;}
+.chat-text{font-size:0.8rem;color:var(--text);}
+
+/* ===== SEARCH ===== */
+.srch{
+  background:var(--card);border:1px solid var(--bd);
+  border-radius:var(--r20);padding:18px 20px;margin-bottom:24px;
+  animation:up .6s .2s ease both;
+}
+.srch-t{font-size:.9rem;font-weight:800;margin-bottom:12px;}
+.srch-row{display:flex;gap:10px;flex-wrap:wrap;}
+.si-wrap{flex:2;min-width:180px;position:relative;}
+.si-wrap input{
+  width:100%;padding:10px 16px 10px 40px;
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);
+  border-radius:30px;color:#fff;font-family:'Cairo',sans-serif;font-size:.84rem;
+  outline:none;transition:border-color .2s;
+}
+.si-wrap input:focus{border-color:var(--pk);}
+.si-wrap input::placeholder{color:rgba(255,255,255,.3);}
+.si-wrap .ico{position:absolute;left:13px;top:50%;transform:translateY(-50%);pointer-events:none;}
+.sel{
+  flex:1;min-width:120px;padding:10px 12px;
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);
+  border-radius:30px;color:#fff;font-family:'Cairo',sans-serif;font-size:.82rem;
+  outline:none;appearance:none;cursor:pointer;transition:border-color .2s;
+}
+.sel:focus{border-color:var(--pk);}
+.sel option{background:#2a0050;}
+.sbtn{
+  padding:10px 20px;border:none;border-radius:30px;
+  background:linear-gradient(135deg,var(--pk),var(--pu));
+  color:#fff;font-family:'Cairo',sans-serif;font-size:.84rem;font-weight:800;
+  cursor:pointer;white-space:nowrap;
+  box-shadow:0 4px 14px rgba(233,30,140,.35);transition:transform .2s,box-shadow .2s;
+}
+.sbtn:hover{transform:scale(1.04);box-shadow:0 6px 20px rgba(233,30,140,.55);}
+
+/* ===== MEMBERS ===== */
+.mem-hdr{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;}
+.mem-hdr h3{font-size:.95rem;font-weight:900;}
+.see-all{font-size:.75rem;color:var(--pk2);transition:color .2s;}
+.see-all:hover{color:#fff;}
+.mgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:28px;}
+.mc{
+  background:var(--card);border:1px solid var(--bd);
+  border-radius:18px;overflow:hidden;
+  transition:transform .3s,box-shadow .3s,border-color .3s;cursor:pointer;
+  animation:up .4s ease both;position:relative;
+}
+.mc:hover{transform:translateY(-6px);box-shadow:0 18px 45px rgba(0,0,0,.35),0 0 22px rgba(233,30,140,.1);border-color:rgba(233,30,140,.25);}
+.mc-av{
+  width:100%;height:105px;display:flex;align-items:center;justify-content:center;
+  font-size:3.2rem;position:relative;overflow:hidden;
+  background:linear-gradient(135deg,rgba(233,30,140,.1),rgba(123,31,162,.15));
+}
+.mc-on{position:absolute;bottom:8px;right:8px;width:9px;height:9px;
+  background:#4caf50;border-radius:50%;border:2px solid rgba(0,0,0,.4);}
+.mc-int{
+  position:absolute;top:7px;left:7px;
+  background:rgba(0,0,0,.3);border-radius:50%;
+  width:26px;height:26px;display:flex;align-items:center;justify-content:center;
+  font-size:.85rem;cursor:pointer;transition:all .2s;border:1px solid rgba(255,255,255,.1);
+}
+.mc-int:hover{background:rgba(233,30,140,.4);transform:scale(1.2);}
+.mc-inf{padding:9px 10px 11px;}
+.mc-nm{font-size:.84rem;font-weight:800;margin-bottom:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.mc-dt{font-size:.68rem;color:var(--text2);margin-bottom:7px;}
+.tag{display:inline-block;padding:2px 8px;border-radius:9px;font-size:.6rem;font-weight:700;}
+.tm{background:rgba(30,136,229,.2);color:#64b5f6;border:1px solid rgba(30,136,229,.3);}
+.tf{background:rgba(233,30,140,.2);color:#f48fb1;border:1px solid rgba(233,30,140,.3);}
+
+/* ===== SUCCESS STORIES ===== */
+.section-title{font-size:1.05rem;font-weight:900;margin-bottom:16px;display:flex;align-items:center;gap:8px;}
+.stories{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:28px;}
+.story-card{
+  background:var(--card);border:1px solid var(--bd);border-radius:var(--r20);
+  padding:20px;text-align:center;transition:transform .3s,box-shadow .3s;
+  position:relative;overflow:hidden;
+}
+.story-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,.3);}
+.story-ring{
+  width:64px;height:64px;border-radius:50%;
+  background:linear-gradient(135deg,var(--pk),var(--pu));
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.8rem;margin:0 auto 12px;
+  box-shadow:0 0 20px rgba(233,30,140,.3);
+}
+.story-names{font-size:.88rem;font-weight:800;margin-bottom:4px;}
+.story-city{font-size:.7rem;color:var(--text2);margin-bottom:10px;}
+.story-q{font-size:.78rem;color:var(--text);line-height:1.7;font-style:italic;}
+.story-date{font-size:.65rem;color:var(--pk2);margin-top:8px;}
+
+/* ===== PACKAGES ===== */
+.pkgs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:28px;}
+.pkg{
+  background:var(--card);border:1px solid var(--bd);border-radius:var(--r20);
+  padding:22px;text-align:center;position:relative;overflow:hidden;
+  transition:transform .3s,box-shadow .3s;
+}
+.pkg:hover{transform:translateY(-5px);}
+.pkg.gold{border-color:rgba(255,215,0,.35);background:linear-gradient(135deg,rgba(255,215,0,.08),rgba(233,30,140,.08));}
+.pkg-badge{
+  position:absolute;top:12px;left:12px;
+  background:linear-gradient(135deg,var(--pk),var(--pu));
+  font-size:.6rem;font-weight:800;padding:3px 8px;border-radius:10px;color:#fff;
+}
+.pkg-icon{font-size:2.5rem;margin-bottom:10px;display:block;}
+.pkg-name{font-size:1rem;font-weight:900;margin-bottom:6px;}
+.pkg-price{
+  font-size:1.8rem;font-weight:900;margin-bottom:4px;
+  background:linear-gradient(135deg,var(--pk),var(--gd));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.pkg-dur{font-size:.72rem;color:var(--text2);margin-bottom:14px;}
+.pkg-features{list-style:none;margin-bottom:18px;text-align:right;}
+.pkg-features li{font-size:.78rem;color:var(--text);padding:4px 0;border-bottom:1px solid rgba(255,255,255,.05);}
+.pkg-features li::before{content:'✅ ';}
+.pkg-btn{
+  width:100%;padding:10px;border:none;border-radius:25px;
+  background:linear-gradient(135deg,var(--pk),var(--pu));
+  color:#fff;font-family:'Cairo',sans-serif;font-size:.84rem;font-weight:800;
+  cursor:pointer;transition:all .2s;
+  box-shadow:0 4px 14px rgba(233,30,140,.35);
+}
+.pkg-btn:hover{transform:scale(1.03);box-shadow:0 6px 22px rgba(233,30,140,.55);}
+
+/* ===== FEATURED MEMBERS ===== */
+.feat{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-bottom:28px;}
+.fc{
+  background:var(--card);border:1px solid rgba(255,215,0,.2);
+  border-radius:var(--r20);padding:16px;display:flex;gap:14px;align-items:center;
+  transition:transform .3s,box-shadow .3s;cursor:pointer;position:relative;overflow:hidden;
+}
+.fc:hover{transform:translateY(-3px);box-shadow:0 14px 35px rgba(0,0,0,.3),0 0 20px rgba(255,215,0,.08);}
+.fc-crown{position:absolute;top:10px;left:10px;font-size:.85rem;}
+.fc-av{
+  width:56px;height:56px;border-radius:50%;flex-shrink:0;
+  background:linear-gradient(135deg,rgba(255,215,0,.2),rgba(233,30,140,.2));
+  border:2px solid rgba(255,215,0,.3);
+  display:flex;align-items:center;justify-content:center;font-size:1.8rem;
+}
+.fc-inf .fc-nm{font-size:.88rem;font-weight:800;margin-bottom:2px;}
+.fc-inf .fc-dt{font-size:.7rem;color:var(--text2);}
+.fc-inf .fc-tag{font-size:.62rem;margin-top:5px;}
+
+/* ===== FAQ ===== */
+.faq{margin-bottom:28px;}
+.faq-item{
+  background:var(--card);border:1px solid var(--bd);border-radius:14px;
+  margin-bottom:8px;overflow:hidden;
+}
+.faq-q{
+  width:100%;background:none;border:none;color:#fff;font-family:'Cairo',sans-serif;
+  font-size:.86rem;font-weight:700;
+  padding:14px 16px;text-align:right;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;
+  transition:background .2s;
+}
+.faq-q:hover{background:rgba(255,255,255,.04);}
+.faq-q .arr{transition:transform .3s;font-size:.75rem;}
+.faq-q.open .arr{transform:rotate(180deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease,padding .3s;
+  padding:0 16px;color:var(--text);font-size:.82rem;line-height:1.9;
+}
+.faq-a.open{max-height:200px;padding:0 16px 14px;}
+
+/* ===== FOOTER ===== */
+.ftr{
+  position:relative;z-index:1;
+  border-top:1px solid var(--bd);
+  background:rgba(13,0,32,.75);backdrop-filter:blur(15px);
+  padding:28px 32px 16px;
+}
+.ftr-g{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;max-width:860px;margin:0 auto 20px;}
+.ftr-col h4{font-size:.84rem;font-weight:800;color:var(--pk2);margin-bottom:10px;}
+.ftr-col a{display:block;color:rgba(255,255,255,.45);font-size:.76rem;margin-bottom:6px;transition:color .2s;}
+.ftr-col a:hover{color:#fff;}
+.ftr-btm{text-align:center;color:rgba(255,255,255,.25);font-size:.68rem;border-top:1px solid rgba(255,255,255,.06);padding-top:14px;}
+
+/* ===== HEART BURST ===== */
+.hb{position:fixed;pointer-events:none;z-index:9999;font-size:1.4rem;animation:burst .8s ease forwards;}
+@keyframes burst{0%{opacity:1;transform:scale(0) translate(0,0)}100%{opacity:0;transform:scale(1.5) translate(var(--dx),var(--dy))}}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:1024px){
+  :root{--sb:0px;}
+  .sb{display:none;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .mgrid{grid-template-columns:repeat(3,1fr);}
+  .stories{grid-template-columns:repeat(2,1fr);}
+  .pkgs{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:768px){
+  :root{--h:56px;}
+  .hdr-mid{display:none;}
+  .logo-s{display:none;}
+  .main{padding:16px 14px;}
+  .top-banners{grid-template-columns:1fr;gap:12px;}
+  .stats{grid-template-columns:repeat(2,1fr);gap:10px;}
+  .sc{padding:14px 8px;}
+  .sn{font-size:1.35rem;}
+  .mgrid{grid-template-columns:repeat(2,1fr);gap:10px;}
+  .stories{grid-template-columns:1fr;}
+  .pkgs{grid-template-columns:1fr;}
+  .feat{grid-template-columns:1fr;}
+  .ftr-g{grid-template-columns:1fr;gap:16px;}
+  .srch-row{flex-direction:column;}
+  .tabs{gap:6px;}
+  .tab{min-width:75px;padding:8px 8px;font-size:.72rem;}
+  .banner-body h2{font-size:1.1rem;}
+  .inner-grid{grid-template-columns:1fr;}
+}
+@media(max-width:420px){
+  .logo-n{font-size:1rem;}
+  .btn-reg{padding:6px 12px;font-size:.72rem;}
+  .mgrid{grid-template-columns:repeat(2,1fr);}
+}
+</style>
+</head>
+<body>
+<div id="hrain"></div>
+
+<header class="hdr">
+  <div class="hdr-logo">
+    <div class="logo-c">💑</div>
+    <div>
+      <div class="logo-n">خطوة زواج</div>
+      <div class="logo-s">البحرين • Bahrain</div>
+    </div>
+  </div>
+
+  <div class="hdr-mid">
+    <span class="rot-txt" id="rotTxt">✨ الزواج رحلة تبدأ بخطوة واحدة — انضم إلينا اليوم</span>
+  </div>
+
+  <div class="hdr-right">
+    <a class="btn-reg" href="register.html">تسجيل مجاني 💕</a>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <aside class="sb">
+    <div class="sb-sec">
+      <div class="sb-ttl">القائمة الرئيسية</div>
+      <ul class="sb-nav">
+        <li><a href="#" class="act">🏠 الرئيسية</a></li>
+        <li><a href="#">💍 الخطابة</a></li>
+        <li><a href="register.html">💎 الاشتراكات</a></li>
+        <li><a href="#">👥 الأعضاء</a></li>
+        <li><a href="#">🏆 قصص النجاح</a></li>
+      </ul>
+    </div>
+
+    <div class="sb-sec">
+      <div class="sb-ttl">روابط سريعة</div>
+      <ul class="sb-sub">
+        <li><a href="#">🔍 البحث المتقدم</a></li>
+        <li><a href="#">👨 أعضاء الرجال</a></li>
+        <li><a href="#">👩 العضوات النساء</a></li>
+        <li><a href="#">🆕 أعضاء جدد</a></li>
+        <li><a href="#">⭐ الأعضاء المميزون</a></li>
+        <li><a href="#">📸 ألبوم الأعراس</a></li>
+      </ul>
+    </div>
+
+    <div class="sb-sec">
+      <div class="sb-ttl">معلومات</div>
+      <ul class="sb-sub">
+        <li><a href="#">📋 شروط الاستخدام</a></li>
+        <li><a href="#">🔐 سياسة الخصوصية</a></li>
+        <li><a href="#">❓ الأسئلة الشائعة</a></li>
+        <li><a href="#">🗑 حذف العضوية</a></li>
+      </ul>
+    </div>
+
+    <div class="wa-box">
+      <div style="font-size:1.4rem;margin-bottom:4px;">📞</div>
+      <div style="font-size:.72rem;color:var(--text2);">تواصل مع المدير</div>
+      <a href="https://wa.me/97366364039" target="_blank">واتساب 💬</a>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <div class="top-banners">
+      <div class="adv-banner khitba">
+        <div class="adv-content">
+          <div class="adv-title">💍 خدمة <span>الخطابة التقليدية</span></div>
+          <div class="adv-desc">تفضّل البحث والتعارف بسرية تامة عبر خطابة متخصصة؟ تواصل مع أم آدم لمساعدتك في إيجاد الشريك المناسب.</div>
+        </div>
+        <button class="adv-btn wa" onclick="window.open('https://wa.me/97366364039?text=مرحباً، أريد الاستفسار عن خدمة الخطابة التقليدية','_blank')">واتساب 💬</button>
+      </div>
+
+      <div class="adv-banner vip">
+        <div class="adv-content">
+          <div class="adv-title">💎 ترقية <span>الحساب المتميز</span></div>
+          <div class="adv-desc">احصل على رسائل غير محدودة، وظهور في قائمة الصدارة، وشارة التحقق الرسمية لزيادة فرصك بنسبة 85%.</div>
+        </div>
+        <button class="adv-btn gold" onclick="location.href='#packages-section'">اشترك الآن ✨</button>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="sc" style="animation-delay:.05s"><span class="si">👨‍💼</span><div class="sn">1,248</div><div class="sl">عضو مسجل</div></div>
+      <div class="sc" style="animation-delay:.1s"><span class="si">💍</span><div class="sn">320</div><div class="sl">قصة نجاح</div></div>
+      <div class="sc" style="animation-delay:.15s"><span class="si">🌟</span><div class="sn">98%</div><div class="sl">رضا الأعضاء</div></div>
+      <div class="sc" style="animation-delay:.2s"><span class="si">🔒</span><div class="sn">100%</div><div class="sl">خصوصية آمنة</div></div>
+    </div>
+
+    <div class="banner">
+      <div class="banner-body">
+        <h2>🎉 عرض خاص — شهر مجاني مع كل باقة ذهبية أو ماسية!</h2>
+        <p>محدود لأول 100 مشترك فقط • سجّل الآن ولا تفوّت الفرصة 💕</p>
+      </div>
+    </div>
+
+    <div class="tabs">
+      <div class="tab act" onclick="setTab(this,'all')"><span>📋</span> شروط الموقع</div>
+      <div class="tab" onclick="setTab(this,'library')"><span>📚</span> المكتبة</div>
+      <div class="tab" onclick="setTab(this,'consult')"><span>⚖️</span> استشارة</div>
+      <div class="tab" onclick="setTab(this,'chat')"><span>💬</span> غرف الشات</div>
+      <div class="tab" onclick="setTab(this,'men')"><span>👨</span> رجال</div>
+      <div class="tab" onclick="setTab(this,'women')"><span>👩</span> نساء</div>
+    </div>
+
+    <div id="tabBox">
+      📋 <strong style="color:#fff">شروط استخدام موقع خطوة زواج:</strong><br>
+      ١- الموقع مخصص للتعارف بهدف الزواج الشرعي فقط.<br>
+      ٢- يُمنع منعاً باتاً نشر أي محتوى غير لائق أو مسيء.<br>
+      ٣- يلتزم العضو بصحة المعلومات المدخلة وتحمّل مسؤوليتها.<br>
+      ٤- يحق للإدارة حذف أي حساب مخالف دون إشعار مسبق.<br>
+      ٥- الموقع لا يتحمل مسؤولية ما يصدر من الأعضاء خارج المنصة.
+    </div>
+
+    <div class="srch">
+      <div class="srch-t">🔍 ابحث عن الأعضاء</div>
+      <div class="srch-row">
+        <div class="si-wrap">
+          <span class="ico">🔍</span>
+          <input type="text" id="srchIn" placeholder="اسم العضو أو رقم العضوية..." oninput="filterMembers()">
+        </div>
+        <select class="sel" id="selGen" onchange="filterMembers()">
+          <option value="">الجنس</option>
+          <option value="m">رجال</option>
+          <option value="f">نساء</option>
+        </select>
+        <select class="sel" id="selAge" onchange="filterMembers()">
+          <option value="">الفئة العمرية</option>
+          <option value="18-25">18-25</option>
+          <option value="26-35">26-35</option>
+          <option value="36-45">36-45</option>
+          <option value="45+">45+</option>
+        </select>
+        <select class="sel" id="selStat" onchange="filterMembers()">
+          <option value="">الحالة</option>
+          <option value="أعزب">أعزب/عزباء</option>
+          <option value="مطلق">مطلق/مطلقة</option>
+          <option value="أرمل">أرمل/أرملة</option>
+        </select>
+        <button class="sbtn" onclick="filterMembers()">بحث 🔍</button>
+      </div>
+    </div>
+
+    <div class="mem-hdr">
+      <h3>👥 أعضاء الموقع</h3>
+      <a class="see-all" href="#">عرض الكل ←</a>
+    </div>
+    <div class="mgrid" id="mgrid"></div>
+
+    <div class="section-title">⭐ الأعضاء المميزون</div>
+    <div class="feat">
+      <div class="fc"><div class="fc-crown">👑</div><div class="fc-av">👨‍💼</div><div class="fc-inf"><div class="fc-nm">أبو محمد — المنامة</div><div class="fc-dt">34 سنة • أعزب • عضو مميز</div><span class="tag tm fc-tag">عضوية ذهبية</span></div></div>
+      <div class="fc"><div class="fc-crown">👑</div><div class="fc-av">👩</div><div class="fc-inf"><div class="fc-nm">أم خالد — المحرق</div><div class="fc-dt">28 سنة • عزباء • عضوة مميزة</div><span class="tag tf fc-tag">عضوية ذهبية</span></div></div>
+      <div class="fc"><div class="fc-crown">💎</div><div class="fc-av">🧔</div><div class="fc-inf"><div class="fc-nm">سعود — الرفاع</div><div class="fc-dt">38 سنة • مطلق • عضو مميز</div><span class="tag tm fc-tag">عضوية ماسية</span></div></div>
+      <div class="fc"><div class="fc-crown">💎</div><div class="fc-av">🧕</div><div class="fc-inf"><div class="fc-nm">فاطمة — عيسى مدينة</div><div class="fc-dt">31 سنة • مطلقة • عضوة مميزة</div><span class="tag tf fc-tag">عضوية ماسية</span></div></div>
+    </div>
+
+    <div class="section-title">💍 قصص نجاح حقيقية</div>
+    <div class="stories">
+      <div class="story-card">
+        <div class="story-ring">💑</div>
+        <div class="story-names">محمد وسارة</div>
+        <div class="story-city">المنامة 🇧🇭</div>
+        <div class="story-q">"تعرفنا عبر الموقع وبعد ثلاثة أشهر كان العقد والحمد لله. شكراً خطوة زواج!"</div>
+        <div class="story-date">مارس 2024</div>
+      </div>
+      <div class="story-card">
+        <div class="story-ring">🌹</div>
+        <div class="story-names">خالد وريم</div>
+        <div class="story-city">المحرق 🇧🇭</div>
+        <div class="story-q">"الموقع جمعنا وكان السبب في سعادتنا. نوصي كل من يبحث عن نصفه الآخر."</div>
+        <div class="story-date">يناير 2025</div>
+      </div>
+      <div class="story-card">
+        <div class="story-ring">✨</div>
+        <div class="story-names">عبدالله وهند</div>
+        <div class="story-city">الرفاع 🇧🇭</div>
+        <div class="story-q">"تجربة رائعة ومريحة وآمنة. الإدارة متعاونة جداً وعملية التسجيل سهلة."</div>
+        <div class="story-date">أبريل 2025</div>
+      </div>
+    </div>
+
+    <div id="packages-section" class="section-title">💎 الباقات والاشتراكات</div>
+    <div class="pkgs">
+      <div class="pkg">
+        <span class="pkg-icon">🆓</span>
+        <div class="pkg-name">الباقة المجانية</div>
+        <div class="pkg-price">مجاني</div>
+        <div class="pkg-dur">للأبد</div>
+        <ul class="pkg-features">
+          <li>تصفح الأعضاء</li>
+          <li>إرسال اهتمام محدود</li>
+          <li>إنشاء ملف شخصي</li>
+        </ul>
+        <button class="pkg-btn" onclick="location.href='register.html'">ابدأ الآن</button>
+      </div>
+
+      <div class="pkg gold">
+        <div class="pkg-badge">الأكثر طلباً 🔥</div>
+        <span class="pkg-icon">🥇</span>
+        <div class="pkg-name">الباقة الذهبية</div>
+        <div class="pkg-price">9 د.ب</div>
+        <div class="pkg-dur">شهرياً</div>
+        <ul class="pkg-features">
+          <li>رسائل غير محدودة</li>
+          <li>ظهور مميز في النتائج</li>
+          <li>إخفاء الملف الشخصي</li>
+          <li>دعم أولوية</li>
+        </ul>
+        <button class="pkg-btn" onclick="location.href='register.html'">اشترك الآن 💕</button>
+      </div>
+
+      <div class="pkg">
+        <span class="pkg-icon">💎</span>
+        <div class="pkg-name">الباقة الماسية</div>
+        <div class="pkg-price">19 د.ب</div>
+        <div class="pkg-dur">شهرياً</div>
+        <ul class="pkg-features">
+          <li>كل مميزات الذهبية</li>
+          <li>شارة التحقق ✔️</li>
+          <li>أولوية في البحث</li>
+          <li>تقرير إحصائي للملف</li>
+          <li>خدمة وسيط زواج</li>
+        </ul>
+        <button class="pkg-btn" onclick="location.href='register.html'">احجز مقعدك 💎</button>
+      </div>
+    </div>
+
+    <div class="section-title">❓ الأسئلة الشائعة</div>
+    <div class="faq">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          هل الموقع مجاني؟ <span class="arr">▼</span>
+        </button>
+        <div class="faq-a">نعم، يمكنك التسجيل والتصفح مجاناً. توفر الباقات المدفوعة مميزات إضافية للتواصل المكثف.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          كيف أضمن خصوصيتي؟ <span class="arr">▼</span>
+        </button>
+        <div class="faq-a">نحن لا نشارك بياناتك مع أطراف ثالثة. يمكنك إخفاء صورتك ومعلوماتك ولا تظهر إلا لمن تختار.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          هل يوجد تحقق من هوية الأعضاء؟ <span class="arr">▼</span>
+        </button>
+        <div class="faq-a">نعم، نطلب تحقق الهوية لأعضاء الباقة الماسية ونراجع الحسابات المبلَّغ عنها بشكل دوري.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          كيف أتواصل مع الإدارة؟ <span class="arr">▼</span>
+        </button>
+        <div class="faq-a">يمكنك التواصل عبر واتساب على الرقم 66364039 أو عبر البريد support@khotwazawaj.com</div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<footer class="ftr">
+  <div class="ftr-g">
+    <div class="ftr-col">
+      <h4>🔐 سياسة الخصوصية</h4>
+      <a href="#">كيف نحمي بياناتك</a>
+      <a href="#">سياسة الكوكيز</a>
+      <a href="#">حقوق الأعضاء</a>
+      <a href="#">حذف البيانات</a>
+    </div>
+    <div class="ftr-col">
+      <h4>ℹ️ حول الموقع</h4>
+      <a href="#">من نحن</a>
+      <a href="#">رسالتنا وأهدافنا</a>
+      <a href="#">قصص النجاح</a>
+      <a href="#">الأسئلة الشائعة</a>
+    </div>
+    <div class="ftr-col">
+      <h4>📞 تواصل معنا</h4>
+      <a href="https://wa.me/97366364039" target="_blank">واتساب: 66364039</a>
+      <a href="#">البحرين 🇧🇭</a>
+      <a href="#">support@khotwazawaj.com</a>
+      <a href="#">www.khotwazawaj.com</a>
+    </div>
+  </div>
+  <div class="ftr-btm">© 2025 خطوة زواج البحرين • جميع الحقوق محفوظة • مخصص للتعارف بهدف الزواج الشرعي 💕</div>
+</footer>
+
+<script>
+/* ===== DATA ===== */
+const members=[
+  {id:'BH001',name:'أبو عبدالله',age:32,city:'المنامة',type:'m',status:'أعزب',online:true},
+  {id:'BH002',name:'أم سلمى',age:28,city:'المحرق',type:'f',status:'عزباء',online:true},
+  {id:'BH003',name:'خالد م.',age:35,city:'الرفاع',type:'m',status:'مطلق',online:false},
+  {id:'BH004',name:'نور ع.',age:25,city:'عيسى مدينة',type:'f',status:'عزباء',online:true},
+  {id:'BH005',name:'عبدالرحمن',age:40,city:'المنامة',type:'m',status:'أرمل',online:false},
+  {id:'BH006',name:'منى خ.',age:30,city:'سترة',type:'f',status:'مطلقة',online:true},
+  {id:'BH007',name:'يوسف س.',age:27,city:'حمد مدينة',type:'m',status:'أعزب',online:true},
+  {id:'BH008',name:'هند ف.',age:33,city:'المنامة',type:'f',status:'أرملة',online:false},
+  {id:'BH009',name:'سعود ر.',age:38,city:'زلاق',type:'m',status:'أعزب',online:true},
+  {id:'BH010',name:'لمياء ع.',age:26,city:'المحرق',type:'f',status:'عزباء',online:true},
+  {id:'BH011',name:'فهد م.',age:31,city:'الرفاع',type:'m',status:'أعزب',online:false},
+  {id:'BH012',name:'ريم ح.',age:29,city:'عيسى مدينة',type:'f',status:'عزباء',online:true},
+  {id:'BH013',name:'أحمد ق.',age:44,city:'البديع',type:'m',status:'مطلق',online:false},
+  {id:'BH014',name:'دانة ف.',age:22,city:'المنامة',type:'f',status:'عزباء',online:true},
+  {id:'BH015',name:'ناصر م.',age:36,city:'سلماباد',type:'m',status:'أعزب',online:true},
+  {id:'BH016',name:'أسماء ك.',age:31,city:'حمد مدينة',type:'f',status:'مطلقة',online:false},
+  {id:'BH017',name:'وليد س.',age:29,city:'المنامة',type:'m',status:'أعزب',online:true},
+  {id:'BH018',name:'شيخة ع.',age:27,city:'المحرق',type:'f',status:'عزباء',online:true},
+  {id:'BH019',name:'إبراهيم ر.',age:33,city:'الرفاع',type:'m',status:'أعزب',online:false},
+  {id:'BH020',name:'وفاء م.',age:35,city:'زلاق',type:'f',status:'أرملة',online:true},
+];
+const avM=['👨','👨‍💼','🧑','👨‍🦱','👨‍🦳','🧔'];
+const avF=['👩','👩‍💼','🧕','👩‍🦱','👩‍🦳','💁‍♀️'];
+
+/* ===== RENDER MEMBERS ===== */
+function render(list){
+  const g=document.getElementById('mgrid');
+  g.innerHTML='';
+  list.forEach((m,i)=>{
+    const av=m.type==='m'?avM[i%avM.length]:avF[i%avF.length];
+    const d=document.createElement('div');
+    d.className='mc';d.style.animationDelay=(i*.04)+'s';
+    d.innerHTML=`
+      <div class="mc-av">
+        ${m.online?'<div class="mc-on"></div>':''}
+        <div class="mc-int" onclick="interest(event,'${m.id}','${m.name}')">🤍</div>
+        ${av}
+      </div>
+      <div class="mc-inf">
+        <div class="mc-nm">${m.name}</div>
+        <div class="mc-dt">${m.age} سنة • ${m.city}</div>
+        <span class="tag ${m.type==='m'?'tm':'tf'}">${m.status}</span>
+      </div>`;
+    d.querySelector('.mc-av').addEventListener('click',function(e){
+      if(e.target.classList.contains('mc-int'))return;
+      window.location.href='profile_'+(m.type==='m'?'male':'female')+'.html';
+    });
+    g.appendChild(d);
+  });
+}
+render(members);
+
+/* ===== FILTER ===== */
+function filterMembers(){
+  const q=(document.getElementById('srchIn').value||'').toLowerCase();
+  const gen=document.getElementById('selGen').value;
+  const age=document.getElementById('selAge').value;
+  const stat=document.getElementById('selStat').value;
+  let list=members.filter(m=>{
+    if(q&&!m.name.toLowerCase().includes(q)&&!m.id.toLowerCase().includes(q))return false;
+    if(gen&&m.type!==gen)return false;
+    if(age){
+      const[lo,hi]=age==='45+'?[45,999]:age.split('-').map(Number);
+      if(m.age<lo||m.age>hi)return false;
+    }
+    if(stat&&!m.status.includes(stat))return false;
+    return true;
+  });
+  render(list);
+}
+
+/* ===== TABS ===== */
+const tabData={
+  all:`📋 <strong style="color:#fff">شروط استخدام موقع خطوة زواج:</strong><br>١- الموقع مخصص للتعارف بهدف الزواج الشرعي فقط.<br>٢- يُمنع منعاً باتاً نشر أي محتوى غير لائق أو مسيء.<br>٣- يلتزم العضو بصحة المعلومات المدخلة.<br>٤- يحق للإدارة حذف أي حساب مخالف دون إشعار مسبق.<br>٥- الموقع لا يتحمل مسؤولية ما يصدر من الأعضاء خارج المنصة.`,
+  library:`📚 <strong style="color:#fff">المكتبة الرقمية الثقافية:</strong><br>نقدم لكم مجموعة من الكتيبات والأدلة الرقمية التثقيفية لتهيئة المقبلين على السعادة الزوجية.
+    <div class="inner-grid">
+      <div class="inner-card"><div>📘</div><div><h4>خارطة مقابلة الزواج</h4><p>دليل عملي شامل يحتوي على الأسئلة الذكية والمحاور الأساسية للمقابلة الأولى بنجاح.</p><a href="#" class="inner-btn">تحميل الكتاب 📥</a></div></div>
+      <div class="inner-card"><div>📙</div><div><h4>دليل الحقوق الأسرية</h4><p>شرح مبسط ومختصر للحقوق والواجبات المتبادلة بين الزوجين وفق الشريعة والقانون.</p><a href="#" class="inner-btn">تحميل الكتاب 📥</a></div></div>
+    </div>`,
+  consult:`⚖️ <strong style="color:#fff">قسم الاستشارات الأسرية والتربوية:</strong><br>خصوصيتكم وسرّيتكم هي أولويتنا القصوى. يمكنكم الآن طلب استشارة مباشرة من أخصائيين معتمدين.
+    <div class="inner-grid">
+      <div class="inner-card"><div>🤝</div><div><h4>استشارة اختيار الشريك</h4><p>جلسة إرشادية لمساعدتك في تحديد المعايير الأنسب لك في شريك العمر المناسب.</p><a href="https://wa.me/97366364039?text=أريد حجز استشارة اختيار الشريك" target="_blank" class="inner-btn">احجز الآن 💬</a></div></div>
+      <div class="inner-card"><div>💡</div><div><h4>حل الخلافات وفترة الخطوبة</h4><p>توجيهات هامة ومدروسة لكيفية التعامل مع التحديات الشائعة خلال فترة الخطوبة وعقد القران.</p><a href="https://wa.me/97366364039?text=أريد حجز استشارة لفترة الخطوبة" target="_blank" class="inner-btn">تواصل معنا 💬</a></div></div>
+    </div>`,
+  chat:`💬 <strong style="color:#fff">غرف الدردشة الجماعية (المحاكاة والتواصل الآمن):</strong><br>
+    <div class="chat-container">
+      <div class="chat-msg"><div>👨</div><div><div class="chat-meta">أبو أحمد (المنامة)</div><div class="chat-text">السلام عليكم، مساؤكم سعيد. هل من نصائح حول الباقة الذهبية؟ ميزاتها ممتازة جداً.</div></div></div>
+      <div class="chat-msg female"><div>🧕</div><div><div class="chat-meta">نور ع. (عيسى مدينة)</div><div class="chat-text">وعليكم السلام، نعم الباقة الذهبية تمنحك تواصل سريع وسلس جداً، بالتوفيق للجميع هنا.</div></div></div>
+      <div class="chat-msg"><div>🧔</div><div><div class="chat-meta">خالد م. (الرفاع)</div><div class="chat-text">الحمد لله تم توفيقي اليوم للتواصل الخارجي الرسمي، شكراً لإدارة المنصة على مجهودها الحثيث.</div></div></div>
+    </div>`,
+  men:`👨 <strong style="color:#fff">أعضاء الرجال:</strong> ${members.filter(m=>m.type==='m').length} عضو مسجل.<br>جميعهم من البحرين يبحثون عن الزواج الشرعي 💍`,
+  women:`👩 <strong style="color:#fff">عضوات النساء:</strong> ${members.filter(m=>m.type==='f').length} عضوة مسجلة.<br>جميعهن من البحرين يبحثن عن الزواج الشرعي 💕`,
+};
+function setTab(el,k){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('act'));
+  el.classList.add('act');
+  document.getElementById('tabBox').innerHTML=tabData[k];
+  if(k==='men')render(members.filter(m=>m.type==='m'));
+  else if(k==='women')render(members.filter(m=>m.type==='f'));
+  else render(members);
+}
+
+/* ===== INTEREST ===== */
+function interest(e,id,name){
+  e.stopPropagation();
+  const btn=e.currentTarget;
+  btn.textContent='❤️';
+  for(let i=0;i<8;i++){
+    const h=document.createElement('div');
+    h.className='hb';
+    h.textContent=['❤️','💕','💗','💖'][~~(Math.random()*4)];
+    h.style.setProperty('--dx',(Math.random()-.5)*110+'px');
+    h.style.setProperty('--dy',-(40+Math.random()*70)+'px');
+    const r=btn.getBoundingClientRect();
+    h.style.top=(r.top+scrollY+r.height/2)+'px';
+    h.style.left=(r.left+scrollX+r.width/2)+'px';
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),900);
+  }
+  const msg=`💕 اهتمام بعضو!\n\nرقم العضوية: ${id}\nالاسم: ${name}\n\nيرجى التواصل للترتيب 🙏`;
+  window.open('https://wa.me/97366364039?text='+encodeURIComponent(msg),'_blank');
+}
+
+/* ===== FAQ ===== */
+function toggleFaq(btn){
+  const a=btn.nextElementSibling;
+  const open=a.classList.contains('open');
+  document.querySelectorAll('.faq-a').forEach(x=>x.classList.remove('open'));
+  document.querySelectorAll('.faq-q').forEach(x=>x.classList.remove('open'));
+  if(!open){a.classList.add('open');btn.classList.add('open');}
+}
+
+/* ===== ROTATING TEXT ===== */
+const txts=[
+  '✨ الزواج رحلة تبدأ بخطوة واحدة — انضم إلينا اليوم',
+  '💕 آلاف الأعضاء من البحرين يبحثون عن نصفهم الآخر',
+  '💍 سجّل الآن مجاناً وابدأ رحلتك نحو السعادة الزوجية',
+  '🌹 خطوة زواج — الموقع الأمين للتعارف الهادف في البحرين',
+  '⭐ أكثر من 320 قصة نجاح حقيقية — كن التالي!',
+];
+let ti=0;
+setInterval(()=>{
+  ti=(ti+1)%txts.length;
+  const el=document.getElementById('rotTxt');
+  el.style.opacity=0;
+  setTimeout(()=>{el.textContent=txts[ti];el.style.opacity=1;},400);
+},5000);
+
+/* ===== HEARTS ===== */
+(function(){
+  const c=document.getElementById('hrain');
+  const h=['❤️','💕','💗','💖','🌹','✨','💫','🌸'];
+  for(let i=0;i<12;i++){
+    const el=document.createElement('div');
+    el.className='hd';
+    el.textContent=h[~~(Math.random()*h.length)];
+    el.style.cssText=`left:${Math.random()*100}%;font-size:${.6+Math.random()*.8}rem;animation-duration:${9+Math.random()*11}s;animation-delay:${Math.random()*20}s`;
+    c.appendChild(el);
+  }
+})();
+</script>
+</body>
+</html>
